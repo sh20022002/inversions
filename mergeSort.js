@@ -1,6 +1,6 @@
 const fs = require('fs');
 
-fs.readFile('inversions\\test.txt', 'utf8', (err, data) => {
+fs.readFile(require('path').join(__dirname, 'test.txt'), 'utf8', (err, data) => {
     if (err) {
         console.error(err);
         return;
